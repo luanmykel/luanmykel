@@ -1,16 +1,46 @@
-## Hi there 👋
+## 👋 Hi there!
+
+I'm a **Full Stack Developer** focused on automation, APIs, and infrastructure. I have experience delivering robust and scalable solutions for businesses and professionals.
+
+### 🧠 Tech Stack
+
+- 🐍 Python, Django, PHP, Laravel  
+- ⚙️ DevOps with Docker, Puppet, and NGINX  
+- 🐧 Linux Server Administration  
+- 🛠️ Custom software development (SaaS platforms, APIs, automation tools)  
+- 🧩 Infrastructure consulting & cloud environment optimization  
+
+---
+
+### 💼 Experience
+
+- 🔧 Development of custom SaaS systems with integrations (Mercado Pago, WhatsApp API, etc.)
+- ☁️ Cloud and Linux server consulting (performance, security, automation)
+- 🚀 Deployments and infrastructure automation for scalable applications
+- 🧑‍💼 Collaborating with businesses to optimize digital workflows and processes
+
+---
+
+### 📫 Contact
+
+- 📧 Email: [luanmykel@hotmail.com](mailto:luanmykel@hotmail.com)
+
+---
+
+### 🧰 Tools I Use Regularly
+
+- 💻 JetBrains, Postman, Git
+- 🔐 UFW, Fail2Ban, Certbot
+- 🐬 MySQL, PostgreSQL, SQLite
+- 🔄 PM2, Systemd, Supervisor
 
 <!--
-**luanmykel/luanmykel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### 📊 GitHub Stats
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=luanmykel&show_icons=true&theme=default" alt="GitHub stats" />
+</p>
+
 -->
