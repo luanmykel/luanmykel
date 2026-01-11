@@ -1,7 +1,7 @@
 ### Building scalable platforms and automations
 
 #### Expertise
-- **Backend:** Python (Django/DRF), PHP (Laravel)  
+- **Backend:** Python (Django/DRF), PHP (Laravel), Go
 - **Frontend:** React + TypeScript  
 - **Databases:** PostgreSQL, MySQL, Redis  
 - **DevOps & Infrastructure:** Docker, Nginx, CI/CD, Linux environments  
